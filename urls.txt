@@ -1,0 +1,13 @@
+# Example target URLs for blind XSS testing
+# Use with: --urls-file urls.txt
+# 
+# IMPORTANT: Only include URLs you are authorized to test!
+
+# Example format (replace with your authorized targets):
+# https://example.com/contact
+# https://example.com/feedback
+# https://example.com/api/v1/comments
+# https://api.example.com/submit
+# https://test.example.com/form
+
+# Add your authorized target URLs below:

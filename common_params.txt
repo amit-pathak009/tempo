@@ -1,0 +1,105 @@
+# Common parameter names for web forms and APIs
+# Use with: --fuzz-params common_params.txt
+
+# Form fields
+name
+email
+username
+password
+firstname
+lastname
+fullname
+phone
+telephone
+mobile
+address
+city
+state
+country
+zipcode
+zip
+postal
+
+# Content fields
+message
+comment
+feedback
+description
+bio
+about
+content
+body
+text
+note
+notes
+reply
+
+# Search & Query
+q
+query
+search
+keyword
+keywords
+term
+terms
+filter
+
+# API common
+id
+uid
+user_id
+token
+key
+api_key
+callback
+redirect
+url
+link
+
+# File operations
+file
+filename
+filepath
+upload
+document
+image
+picture
+
+# Actions
+action
+method
+type
+mode
+status
+state
+
+# Metadata
+title
+subject
+topic
+category
+tag
+tags
+label
+labels
+
+# Debugging/Hidden
+debug
+test
+admin
+dev
+development
+staging
+internal
+hidden
+secret
+
+# Multi-language
+nombre
+correo
+mensaje
+nom
+prenom
+nachricht
+nome
+mensagem

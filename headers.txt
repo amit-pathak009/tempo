@@ -1,0 +1,49 @@
+# Common HTTP headers for blind XSS injection testing
+# Use with: --headers-file headers.txt
+
+# Request headers
+User-Agent
+Referer
+Origin
+Accept
+Accept-Language
+Accept-Encoding
+
+# Forwarding headers
+X-Forwarded-For
+X-Forwarded-Host
+X-Forwarded-Proto
+X-Real-IP
+X-Originating-IP
+X-Remote-IP
+X-Client-IP
+
+# Custom/Application headers
+X-Custom-Header
+X-Api-Key
+X-Auth-Token
+X-Request-Id
+X-Correlation-Id
+X-Trace-Id
+X-Session-Id
+
+# Caching
+Cache-Control
+If-None-Match
+If-Modified-Since
+
+# Authentication
+Authorization
+Cookie
+X-CSRF-Token
+
+# Debugging
+X-Debug
+X-Debug-Mode
+X-Test
+X-Internal
+
+# WAF bypass attempts
+X-Original-URL
+X-Rewrite-URL
+X-Forwarded-URI
